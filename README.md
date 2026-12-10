@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" alt="Erish Prajapati, Backend Developer" width="100%">
-</picture>
-
 <div align="center">
 
 # Hi, I'm Erish Prajapati
@@ -11,6 +5,12 @@
 **Backend Developer** | Java · Spring Boot · Python · PostgreSQL
 
 I build backend systems with a focus on relational database design, API security and transactional integrity. I like understanding why a system fails, not just getting it to work once.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="Erish Prajapati's 3D GitHub contribution calendar" width="100%">
+</picture>
 
 </div>
 
@@ -29,15 +29,15 @@ I build backend systems with a focus on relational database design, API security
 
 ### Selected Projects
 
-#### [Delivery Risk Prediction System](https://github.com/irishprajapati/REPLACE-REPO-NAME)
+#### [Delivery Risk Prediction System](https://github.com/irishprajapati/Delivery-Risk-Predictor)
 * **Stack:** Python, FastAPI, PostgreSQL, scikit-learn
 * **Focus:** Scores the risk of delivery failure before dispatch using factors such as address clarity and payment method.
 
-#### [Spring Boot Real-Time Chat Backend](https://github.com/irishprajapati/REPLACE-REPO-NAME)
+#### [Spring Boot Real-Time Chat Backend](https://github.com/irishprajapati/Chat-Application)
 * **Stack:** Java, Spring Boot, PostgreSQL, WebSocket, JWT
 * **Focus:** JWT-based authentication, persistent message storage and WebSocket endpoints for user-to-user messaging.
 
-#### [Role-Based Project Management API](https://github.com/irishprajapati/REPLACE-REPO-NAME)
+#### [Role-Based Project Management API](https://github.com/irishprajapati/Project-Management-System)
 * **Stack:** Python, FastAPI, PostgreSQL
 * **Focus:** REST API with role-based access control and relational data modeling.
 
@@ -75,7 +75,7 @@ I build backend systems with a focus on relational database design, API security
 
 ### Contact
 
-* **Email:** [sendtoerish.com.com](mailto:sendtoerish.com)
+* **Email:** [sendtoerish@gmail.com](mailto:sendtoerish@gmail.com)
 * **Location:** Nepal
 
 <div align="center">
