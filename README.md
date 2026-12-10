@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Erish Prajapati
+# Hi, I'm Irish Prajapati
 
 **Backend Developer** | Java · Spring Boot · Python · PostgreSQL
 
